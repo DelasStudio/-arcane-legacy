@@ -1,0 +1,6 @@
+{
+  "appId": "com.delasstudio.arcanelegacy",
+  "appName": "ARCANE LEGACY",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
