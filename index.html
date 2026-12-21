@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#090d18">
+  <title>ARCANE LEGACY</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <div id="game"></div>
+  <div class="vignette"></div>
+  <header class="topbar"><div class="brand">ARCANE <span>LEGACY</span></div><div class="chapter">ГЛАВА I · ПРОБУЖДЕНИЕ</div></header>
+  <section class="quest"><small>ТЕКУЩЕЕ ЗАДАНИЕ</small><strong>Исследуйте двор академии</strong><span>Найдите путь к главному залу</span></section>
+  <div class="crosshair">＋</div>
+  <section class="hud">
+    <div class="stat"><span>ЗДОРОВЬЕ</span><div class="bar"><i id="health"></i></div></div>
+    <div class="stat mana"><span>МАНА</span><div class="bar"><i id="mana"></i></div></div>
+    <div class="spellname">✧ ОГНЕННЫЙ ШАР <small>ЗАРЯД: <b id="charges">∞</b></small></div>
+  </section>
+  <div class="touch-ui">
+    <div id="stick" class="stick"><div id="knob" class="knob"></div></div>
+    <button id="cast" class="cast">✦<small>МАГИЯ</small></button>
+  </div>
+  <div id="toast" class="toast">ARCANE LEGACY · ПРОТОТИП 0.1</div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
